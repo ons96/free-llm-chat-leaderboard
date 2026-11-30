@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-11-23T17:30:40Z",
- "total_models": 477,
- "free_models_count": 12,
+ "fetched_at": "2026-11-30T18:31:06Z",
+ "total_models": 469,
+ "free_models_count": 10,
  "models": [
   {
    "id": "baidu/ernie-5.5-flash-preview:free",
@@ -18,22 +18,6 @@
    },
    "created": 1794333533,
    "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total..."
-  },
-  {
-   "id": "dots-studio/dots-3-note-preview:free",
-   "name": "Dots Studio: Dots3-Note Preview (free)",
-   "context_length": 512000,
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "context_length": 512000,
-    "max_completion_tokens": 460800,
-    "is_moderated": false
-   },
-   "created": 1786680361,
-   "description": "Dots3-Note Preview is an open-weight mixture-of-experts model from Dots Studio, with 16B active parameters out of 280B total. It is the lightest model in the Dots 3 family and is..."
   },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -66,22 +50,6 @@
    },
    "created": 1775148486,
    "description": "Gemma 4 31B Instruct is Google DeepMind's 30.7B dense multimodal model supporting text and image input with text output. Features a 256K token context window, configurable thinking/reasoning mode, native function..."
-  },
-  {
-   "id": "inclusionai/ling-3.2-flash:free",
-   "name": "inclusionAI: Ling 3.2 Flash (free)",
-   "context_length": 1048576,
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "context_length": 1048576,
-    "max_completion_tokens": 262144,
-    "is_moderated": false
-   },
-   "created": 1794591958,
-   "description": "Ling 3.2 Flash is a hybrid reasoning model from inclusionAI that accepts text and image input, with a 1M-token context window and up to 200 images per request. Thinking can..."
   },
   {
    "id": "liquid/lfm-3-1.7b:free",
@@ -173,7 +141,7 @@
    },
    "top_provider": {
     "context_length": 1048576,
-    "max_completion_tokens": 131072,
+    "max_completion_tokens": 943718,
     "is_moderated": false
    },
    "created": 1793207893,
