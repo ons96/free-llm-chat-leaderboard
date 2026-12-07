@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "count": 548,
+  "count": 550,
   "models": [
     {
       "family": "agnes-1.5-flash",
@@ -119,6 +119,20 @@
       "match_confidence": "high",
       "model_id": "alpaca-13b",
       "arena_score": 1070
+    },
+    {
+      "family": "amazon-ergo",
+      "sources": [
+        "artificial_analysis"
+      ],
+      "match_confidence": "high",
+      "model_id": "amazon-ergo",
+      "provider_name": "Artificial Analysis",
+      "context": 1000000,
+      "intelligence": 38.0205690673569,
+      "release_date": "2026-12-01",
+      "price_input_1m": 1,
+      "price_output_1m": 3
     },
     {
       "family": "amazon-nova-experimental-chat-10-09",
@@ -1360,19 +1374,6 @@
       "arena_score": 1468
     },
     {
-      "family": "ernie-5.5-flash-preview",
-      "sources": [
-        "openrouter"
-      ],
-      "match_confidence": "high",
-      "model_id": "baidu/ernie-5.5-flash-preview:free",
-      "provider_name": "OpenRouter",
-      "context": 1024000,
-      "virtual_models": [],
-      "notes": "",
-      "pinned": false
-    },
-    {
       "family": "fable-5",
       "sources": [
         "gateway"
@@ -1404,12 +1405,25 @@
       "arena_score": 993
     },
     {
-      "family": "flint-v1.0",
+      "family": "flint-latest",
       "sources": [
         "openrouter"
       ],
       "match_confidence": "high",
-      "model_id": "recursive/flint-v1.0:free",
+      "model_id": "~recursive/flint-latest:free",
+      "provider_name": "OpenRouter",
+      "context": 262144,
+      "virtual_models": [],
+      "notes": "",
+      "pinned": false
+    },
+    {
+      "family": "flint-v1.1",
+      "sources": [
+        "openrouter"
+      ],
+      "match_confidence": "high",
+      "model_id": "recursive/flint-v1.1:free",
       "provider_name": "OpenRouter",
       "context": 262144,
       "virtual_models": [],
@@ -2280,8 +2294,8 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false,
-      "intelligence": 31.5523717428719,
-      "release_date": "2026-08-18",
+      "intelligence": 41.6819477980116,
+      "release_date": "2026-12-02",
       "price_input_1m": 1.4,
       "price_output_1m": 4.4,
       "arena_score": 1471,
@@ -3906,20 +3920,6 @@
       "pinned": false
     },
     {
-      "family": "mimo-v2-6-pro",
-      "sources": [
-        "artificial_analysis"
-      ],
-      "match_confidence": "high",
-      "model_id": "mimo-v2-6-pro",
-      "provider_name": "Artificial Analysis",
-      "context": 1000000,
-      "intelligence": 29.9402883598371,
-      "release_date": "2026-09-21",
-      "price_input_1m": 0.435,
-      "price_output_1m": 0.87
-    },
-    {
       "family": "mimo-v2-flash",
       "sources": [
         "gateway"
@@ -4213,6 +4213,20 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false
+    },
+    {
+      "family": "minimax-m4",
+      "sources": [
+        "artificial_analysis"
+      ],
+      "match_confidence": "high",
+      "model_id": "minimax-m4",
+      "provider_name": "Artificial Analysis",
+      "context": 1000000,
+      "intelligence": 46.6982704751241,
+      "release_date": "2026-12-03",
+      "price_input_1m": 0.8,
+      "price_output_1m": 3.1
     },
     {
       "family": "ministral-8b",
@@ -5697,20 +5711,6 @@
       "pinned": false
     },
     {
-      "family": "qwen3-8-27b",
-      "sources": [
-        "artificial_analysis"
-      ],
-      "match_confidence": "high",
-      "model_id": "qwen3-8-27b",
-      "provider_name": "Artificial Analysis",
-      "context": 256000,
-      "intelligence": 20.1068756031705,
-      "release_date": "2026-08-14",
-      "price_input_1m": 0.5,
-      "price_output_1m": 3
-    },
-    {
       "family": "qwen3-8b",
       "sources": [
         "gateway"
@@ -6124,6 +6124,20 @@
       "notes": "",
       "pinned": false,
       "arena_score": 1491
+    },
+    {
+      "family": "qwen4-35b-a3b",
+      "sources": [
+        "artificial_analysis"
+      ],
+      "match_confidence": "high",
+      "model_id": "qwen4-35b-a3b",
+      "provider_name": "Artificial Analysis",
+      "context": 983616,
+      "intelligence": 24.714610711491,
+      "release_date": "2026-12-04",
+      "price_input_1m": 0.06,
+      "price_output_1m": 0.36
     },
     {
       "family": "qwen4-max",
@@ -6591,6 +6605,19 @@
       "provider_name": "Cloudflare Workers AI",
       "tps": 500,
       "context": 2048,
+      "virtual_models": [],
+      "notes": "",
+      "pinned": false
+    },
+    {
+      "family": "toolcall",
+      "sources": [
+        "openrouter"
+      ],
+      "match_confidence": "high",
+      "model_id": "scaledown/toolcall:free",
+      "provider_name": "OpenRouter",
+      "context": 1000000,
       "virtual_models": [],
       "notes": "",
       "pinned": false

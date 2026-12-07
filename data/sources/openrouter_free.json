@@ -1,24 +1,8 @@
 {
- "fetched_at": "2026-11-30T18:31:06Z",
- "total_models": 469,
- "free_models_count": 10,
+ "fetched_at": "2026-12-07T18:36:50Z",
+ "total_models": 465,
+ "free_models_count": 11,
  "models": [
-  {
-   "id": "baidu/ernie-5.5-flash-preview:free",
-   "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
-   "context_length": 1024000,
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "context_length": 1024000,
-    "max_completion_tokens": 921600,
-    "is_moderated": false
-   },
-   "created": 1794333533,
-   "description": "ERNIE 5.5 Flash Preview is the latest foundation model in the ERNIE family, with comprehensive improvements in coding, agentic capabilities, knowledge work, and deep research. It has 280 billion total..."
-  },
   {
    "id": "google/gemma-4-26b-a4b-it:free",
    "name": "Google: Gemma 4 26B A4B  (free)",
@@ -148,8 +132,8 @@
    "description": "Particle-1 is a token-efficient agentic coding model from Particle AI, post-trained on DeepSeek V4.1 Flash. It is suited for software engineering work such as terminal workflows, codebase changes, and data..."
   },
   {
-   "id": "recursive/flint-v1.0:free",
-   "name": "Recursive: Flint (free)",
+   "id": "recursive/flint-v1.1:free",
+   "name": "Recursive: Flint 1.1 (free)",
    "context_length": 262144,
    "pricing": {
     "prompt": "0",
@@ -160,8 +144,40 @@
     "max_completion_tokens": 235929,
     "is_moderated": false
    },
-   "created": 1792622765,
-   "description": "Flint is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 40B total, built by Recursive's autoresearch system Eureka Machine for coding agents. It is suited..."
+   "created": 1796248465,
+   "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and..."
+  },
+  {
+   "id": "scaledown/toolcall:free",
+   "name": "ScaleDown: Toolcall (free)",
+   "context_length": 1000000,
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1000000,
+    "max_completion_tokens": 900000,
+    "is_moderated": false
+   },
+   "created": 1796133865,
+   "description": "Toolcall is a Constrained Decoding Model (CDM) from ScaleDown. ScaleDown Toolcall is constrained to the tools you supply, so it never generates text or content: it only returns the tool..."
+  },
+  {
+   "id": "~recursive/flint-latest:free",
+   "name": "Recursive: Flint Latest (free)",
+   "context_length": 262144,
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 262144,
+    "max_completion_tokens": 235929,
+    "is_moderated": false
+   },
+   "created": 1796252847,
+   "description": "This model always redirects to the latest model in the Flint family."
   }
  ]
 }
