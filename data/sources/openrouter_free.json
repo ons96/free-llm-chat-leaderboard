@@ -1,6 +1,6 @@
 {
- "fetched_at": "2026-12-15T00:43:40Z",
- "total_models": 469,
+ "fetched_at": "2026-12-18T19:22:23Z",
+ "total_models": 475,
  "free_models_count": 13,
  "models": [
   {
@@ -50,22 +50,6 @@
    },
    "created": 1794009477,
    "description": "A compact 1.7B-parameter text model with a 256K-token context, post-trained for agents, tool calling, and structured outputs. It reasons before it answers. Prompts and outputs may be retained and used..."
-  },
-  {
-   "id": "meta/muse-ember-1.1:free",
-   "name": "Meta: Muse Ember 1.1 (free)",
-   "context_length": 1048576,
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "context_length": 1048576,
-    "max_completion_tokens": 524288,
-    "is_moderated": false
-   },
-   "created": 1796741635,
-   "description": "Muse Ember 1.1 is a lightweight execution model from Meta and the successor to [Muse Ember](/meta/muse-ember). It is suited for high-volume coding and agent work, such as coding subtasks, document..."
   },
   {
    "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -146,6 +130,22 @@
    },
    "created": 1796248465,
    "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and..."
+  },
+  {
+   "id": "scaledown/toolcall-fast:free",
+   "name": "ScaleDown: Toolcall Fast (free)",
+   "context_length": 100000,
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 100000,
+    "max_completion_tokens": 90000,
+    "is_moderated": false
+   },
+   "created": 1797356898,
+   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you..."
   },
   {
    "id": "scaledown/toolcall:free",

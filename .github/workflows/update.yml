@@ -2,8 +2,8 @@ name: Refresh leaderboard data
 
 on:
   schedule:
-    # Weekly, Monday 06:00 UTC — keeps Actions usage minimal (free tier friendly)
-    - cron: "0 6 * * 1"
+    # Daily 06:00 UTC. Repo is public, so Actions minutes are unlimited.
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:

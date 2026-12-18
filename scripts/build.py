@@ -7,6 +7,7 @@ Run locally or in GitHub Actions:
 Steps:
   1. fetch_arena.py      (arena.ai text leaderboard, no auth)
   2. fetch_aa.py         (Artificial Analysis: API if AA_API_KEY set, else RSC scrape)
+     fetch_aa_providers.py (AA providers leaderboard, status=all: every model/provider row)
   3. fetch_openrouter.py (OpenRouter :free models, no auth)
   4. fetch_benchmarks.py (free-llm-benchmarking speed probes, no auth)
   5. merge.py            (normalize + fuzzy match across sources)
@@ -24,7 +25,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS = Path(__file__).resolve().parent
 
-STEPS = ["fetch_arena.py", "fetch_aa.py", "fetch_openrouter.py",
+STEPS = ["fetch_arena.py", "fetch_aa.py", "fetch_aa_providers.py", "fetch_openrouter.py",
          "fetch_benchmarks.py", "merge.py", "score.py"]
 
 
