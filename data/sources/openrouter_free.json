@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-18T19:22:23Z",
- "total_models": 475,
- "free_models_count": 13,
+ "fetched_at": "2026-12-19T11:15:26Z",
+ "total_models": 479,
+ "free_models_count": 14,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -114,6 +114,22 @@
    },
    "created": 1792076662,
    "description": "NVIDIA Nemotron 3.5 Super VL is an open multimodal mixture-of-experts model from NVIDIA, with 12B active parameters out of 120B total. It takes text, images, documents, GUI screenshots, and video..."
+  },
+  {
+   "id": "prime-intellect/intellect-4:free",
+   "name": "Prime Intellect: INTELLECT-4 (free)",
+   "context_length": 1048576,
+   "pricing": {
+    "prompt": "0",
+    "completion": "0"
+   },
+   "top_provider": {
+    "context_length": 1048576,
+    "max_completion_tokens": 131072,
+    "is_moderated": false
+   },
+   "created": 1797646072,
+   "description": "INTELLECT-4 is a 284B-parameter Mixture-of-Experts model (13B active) from Prime Intellect, post-trained from DeepSeek-V4-Flash-Base for long-running agentic work. It is trained as a recursive language model: it acts by writing..."
   },
   {
    "id": "recursive/flint-v1.1:free",

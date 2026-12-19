@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "count": 552,
+  "count": 553,
   "models": [
     {
       "family": "agnes-1.5-flash",
@@ -3059,6 +3059,19 @@
       "arena_score": 1356
     },
     {
+      "family": "intellect-4",
+      "sources": [
+        "openrouter"
+      ],
+      "match_confidence": "high",
+      "model_id": "prime-intellect/intellect-4:free",
+      "provider_name": "OpenRouter",
+      "context": 1048576,
+      "virtual_models": [],
+      "notes": "",
+      "pinned": false
+    },
+    {
       "family": "internlm2-5-20b",
       "sources": [
         "arena"
@@ -3347,19 +3360,6 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false
-    },
-    {
-      "family": "ling-3-2-flash",
-      "sources": [
-        "artificial_analysis"
-      ],
-      "match_confidence": "high",
-      "model_id": "ling-3-2-flash",
-      "provider_name": "Artificial Analysis",
-      "context": 1048576,
-      "release_date": "2026-12-05",
-      "price_input_1m": 0.075,
-      "price_output_1m": 0.22
     },
     {
       "family": "ling-3.0-tiny",
@@ -4543,6 +4543,18 @@
       "match_confidence": "high",
       "model_id": "muse-glimmer",
       "arena_score": 1425
+    },
+    {
+      "family": "muse-glimmer-1-5",
+      "sources": [
+        "artificial_analysis"
+      ],
+      "match_confidence": "high",
+      "model_id": "muse-glimmer-1-5",
+      "provider_name": "Artificial Analysis",
+      "context": 1048576,
+      "intelligence": 30.9563487396769,
+      "release_date": "2026-12-18"
     },
     {
       "family": "muse-glimmer-30b",
