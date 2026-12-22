@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "count": 553,
+  "count": 554,
   "models": [
     {
       "family": "agnes-1.5-flash",
@@ -723,16 +723,16 @@
       "pinned": false
     },
     {
-      "family": "claude-opus-5-5",
+      "family": "claude-opus-5-6",
       "sources": [
         "artificial_analysis"
       ],
       "match_confidence": "high",
-      "model_id": "claude-opus-5-5",
+      "model_id": "claude-opus-5-6",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 55.1326026904028,
-      "release_date": "2026-09-22",
+      "intelligence": 64.8220829086377,
+      "release_date": "2026-12-21",
       "price_input_1m": 4,
       "price_output_1m": 20
     },
@@ -841,16 +841,16 @@
       "pinned": false
     },
     {
-      "family": "claude-sonnet-5-5",
+      "family": "claude-sonnet-5-6",
       "sources": [
         "artificial_analysis"
       ],
       "match_confidence": "high",
-      "model_id": "claude-sonnet-5-5",
+      "model_id": "claude-sonnet-5-6",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 51.9579804656421,
-      "release_date": "2026-09-28",
+      "intelligence": 59.1400012794192,
+      "release_date": "2026-12-21",
       "price_input_1m": 2,
       "price_output_1m": 10
     },
@@ -5341,6 +5341,19 @@
       "arena_score": 1139
     },
     {
+      "family": "particle-1",
+      "sources": [
+        "openrouter"
+      ],
+      "match_confidence": "high",
+      "model_id": "particle-ai/particle-1:free",
+      "provider_name": "OpenRouter",
+      "context": 1048576,
+      "virtual_models": [],
+      "notes": "",
+      "pinned": false
+    },
+    {
       "family": "perplexity",
       "sources": [
         "chat_ui"
@@ -6203,8 +6216,8 @@
       "context": 1048576,
       "intelligence": 15.3987763518086,
       "release_date": "2026-10-16",
-      "price_input_1m": 0.4,
-      "price_output_1m": 1.2
+      "price_input_1m": 0.35,
+      "price_output_1m": 1.1
     },
     {
       "family": "reka-core",
