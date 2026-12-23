@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-22T13:13:40Z",
- "total_models": 489,
- "free_models_count": 15,
+ "fetched_at": "2026-12-23T12:54:29Z",
+ "total_models": 488,
+ "free_models_count": 14,
  "models": [
   {
    "id": "google/gemma-4-26b-a4b-it:free",
@@ -162,22 +162,6 @@
    },
    "created": 1796248465,
    "description": "Flint 1.1 is an open-weight mixture-of-experts model from Recursive, with about 2.5B active parameters out of 39.8B total, built for coding agents. It improves agentic coding, multi-turn tool use, and..."
-  },
-  {
-   "id": "scaledown/toolcall-fast:free",
-   "name": "ScaleDown: Toolcall Fast (free)",
-   "context_length": 100000,
-   "pricing": {
-    "prompt": "0",
-    "completion": "0"
-   },
-   "top_provider": {
-    "context_length": 100000,
-    "max_completion_tokens": 90000,
-    "is_moderated": false
-   },
-   "created": 1797356898,
-   "description": "Toolcall-Fast is the same Constrained Decoding Model (CDM) as ScaleDown Toolcall, with input capped at 100k tokens so it responds with lower latency. It is constrained to the tools you..."
   },
   {
    "id": "scaledown/toolcall:free",

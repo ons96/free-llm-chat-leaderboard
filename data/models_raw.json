@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "count": 554,
+  "count": 553,
   "models": [
     {
       "family": "agnes-1.5-flash",
@@ -4554,7 +4554,9 @@
       "provider_name": "Artificial Analysis",
       "context": 1048576,
       "intelligence": 30.9563487396769,
-      "release_date": "2026-12-18"
+      "release_date": "2026-12-18",
+      "price_input_1m": 0.3,
+      "price_output_1m": 1.2
     },
     {
       "family": "muse-glimmer-30b",
@@ -6650,19 +6652,6 @@
       "model_id": "scaledown/toolcall:free",
       "provider_name": "OpenRouter",
       "context": 1000000,
-      "virtual_models": [],
-      "notes": "",
-      "pinned": false
-    },
-    {
-      "family": "toolcall-fast",
-      "sources": [
-        "openrouter"
-      ],
-      "match_confidence": "high",
-      "model_id": "scaledown/toolcall-fast:free",
-      "provider_name": "OpenRouter",
-      "context": 100000,
       "virtual_models": [],
       "notes": "",
       "pinned": false
