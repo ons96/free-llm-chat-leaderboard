@@ -129,7 +129,7 @@
       "model_id": "amazon-ergo",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 34.830384422829,
+      "intelligence": 35.0742516666963,
       "release_date": "2026-12-01",
       "price_input_1m": 1,
       "price_output_1m": 3
@@ -483,7 +483,7 @@
       "model_id": "claude-fable-5-2",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 61.6210085199667,
+      "intelligence": 61.8857992847575,
       "release_date": "2026-11-09",
       "price_input_1m": 8,
       "price_output_1m": 40
@@ -545,7 +545,7 @@
       "model_id": "claude-haiku-5-5",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 34.0514162343535,
+      "intelligence": 34.1524263353636,
       "release_date": "2026-10-07",
       "price_input_1m": 0.1,
       "price_output_1m": 0.5
@@ -731,7 +731,7 @@
       "model_id": "claude-opus-5-6",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 64.8220829086377,
+      "intelligence": 65.2297308162856,
       "release_date": "2026-12-21",
       "price_input_1m": 4,
       "price_output_1m": 20
@@ -849,7 +849,7 @@
       "model_id": "claude-sonnet-5-6",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 59.1400012794192,
+      "intelligence": 59.3083817933741,
       "release_date": "2026-12-21",
       "price_input_1m": 2,
       "price_output_1m": 10
@@ -1240,7 +1240,7 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false,
-      "intelligence": 37.669652716048,
+      "intelligence": 39.5650351114304,
       "release_date": "2026-12-14",
       "price_input_1m": 0.3,
       "price_output_1m": 1.2,
@@ -1785,7 +1785,7 @@
       "model_id": "gemini-4-carbon",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 55.1224907887534,
+      "intelligence": 55.3158529821156,
       "release_date": "2026-10-28",
       "price_input_1m": 4,
       "price_output_1m": 20
@@ -1799,7 +1799,7 @@
       "model_id": "gemini-4-neon",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 59.1047350754494,
+      "intelligence": 59.3904493611637,
       "release_date": "2026-11-18",
       "price_input_1m": 3,
       "price_output_1m": 15
@@ -1852,7 +1852,7 @@
       "model_id": "gemini-helium",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 54.7610961734445,
+      "intelligence": 55.3116012239496,
       "release_date": "2026-12-18",
       "price_input_1m": 1.5,
       "price_output_1m": 7.5
@@ -2504,7 +2504,7 @@
       "model_id": "gpt-6-1-terra",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 46.9858536044553,
+      "intelligence": 47.0572821758839,
       "release_date": "2026-10-26",
       "price_input_1m": 1,
       "price_output_1m": 5
@@ -2770,7 +2770,7 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false,
-      "intelligence": 34.0058304066585,
+      "intelligence": 34.3925547933829,
       "release_date": "2026-09-21",
       "price_input_1m": 2,
       "price_output_1m": 6,
@@ -3043,7 +3043,7 @@
       "model_id": "inkling-2-small",
       "provider_name": "Artificial Analysis",
       "context": 1024000,
-      "intelligence": 27.7608015824852,
+      "intelligence": 27.8827352044188,
       "release_date": "2026-11-05",
       "price_input_1m": 0.3,
       "price_output_1m": 1
@@ -3200,7 +3200,7 @@
       "model_id": "kimi-k3-1-pro",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 43.0565261944611,
+      "intelligence": 43.1575362954712,
       "release_date": "2026-10-23",
       "price_input_1m": 2,
       "price_output_1m": 10
@@ -4235,7 +4235,7 @@
       "model_id": "minimax-m4",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 42.7126721186827,
+      "intelligence": 43.3937687997794,
       "release_date": "2026-12-03",
       "price_input_1m": 0.8,
       "price_output_1m": 3.1
@@ -4273,7 +4273,7 @@
       "model_id": "mistral-5-0-flash",
       "provider_name": "Artificial Analysis",
       "context": 1000000,
-      "intelligence": 36.6653457101621,
+      "intelligence": 36.7367742815907,
       "release_date": "2026-12-17",
       "price_input_1m": 0.21,
       "price_output_1m": 0.6
@@ -4530,7 +4530,7 @@
       "model_id": "muse-ember-1-1",
       "provider_name": "Artificial Analysis",
       "context": 1048576,
-      "intelligence": 37.0874483926278,
+      "intelligence": 37.3731626783421,
       "release_date": "2026-12-08",
       "price_input_1m": 0.07,
       "price_output_1m": 0.35
@@ -4633,7 +4633,7 @@
       "model_id": "muse-wonder",
       "provider_name": "Artificial Analysis",
       "context": 1048576,
-      "intelligence": 39.8816962357532,
+      "intelligence": 40.3102676643246,
       "release_date": "2026-10-12",
       "price_input_1m": 4,
       "price_output_1m": 20
@@ -6168,7 +6168,7 @@
       "model_id": "qwen4-35b-a3b",
       "provider_name": "Artificial Analysis",
       "context": 983616,
-      "intelligence": 23.9178322499536,
+      "intelligence": 23.9683373004586,
       "release_date": "2026-12-04",
       "price_input_1m": 0.06,
       "price_output_1m": 0.36
@@ -6182,7 +6182,7 @@
       "model_id": "qwen4-max",
       "provider_name": "Artificial Analysis",
       "context": 983616,
-      "intelligence": 39.2375112348723,
+      "intelligence": 39.4395314368925,
       "release_date": "2026-11-16",
       "price_input_1m": 1.5,
       "price_output_1m": 4.5
@@ -6399,7 +6399,7 @@
       "model_id": "solar-mini-4-5",
       "provider_name": "Artificial Analysis",
       "context": 524288,
-      "intelligence": 22.7055688308911,
+      "intelligence": 22.7560738813961,
       "release_date": "2026-12-08",
       "price_input_1m": 0.1,
       "price_output_1m": 0.4
