@@ -3362,6 +3362,20 @@
       "pinned": false
     },
     {
+      "family": "ling-3-3-flash",
+      "sources": [
+        "artificial_analysis"
+      ],
+      "match_confidence": "high",
+      "model_id": "ling-3-3-flash",
+      "provider_name": "Artificial Analysis",
+      "context": 1048576,
+      "intelligence": 41.1036552121003,
+      "release_date": "2026-12-25",
+      "price_input_1m": 0.35,
+      "price_output_1m": 1.4
+    },
+    {
       "family": "ling-3.0-tiny",
       "sources": [
         "gateway"
@@ -6218,7 +6232,7 @@
       "context": 1048576,
       "intelligence": 15.3987763518086,
       "release_date": "2026-10-16",
-      "price_input_1m": 0.35,
+      "price_input_1m": 0.33,
       "price_output_1m": 1.1
     },
     {
@@ -6599,20 +6613,6 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false
-    },
-    {
-      "family": "tencent-hy4",
-      "sources": [
-        "artificial_analysis"
-      ],
-      "match_confidence": "high",
-      "model_id": "tencent-hy4",
-      "provider_name": "Artificial Analysis",
-      "context": 1048576,
-      "intelligence": 32.2165328078716,
-      "release_date": "2026-11-03",
-      "price_input_1m": 0.834,
-      "price_output_1m": 2.501
     },
     {
       "family": "tim-qwen3.6-27b",
