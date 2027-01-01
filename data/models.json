@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T13:41:31Z",
-  "count": 287,
+  "generated_at": "2027-01-01T14:13:32Z",
+  "count": 288,
   "scoring": {
     "weights": {
       "intelligence": 0.3,
@@ -31,9 +31,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 75.8,
-      "intelligence": 90.5,
-      "grounding": 90.5,
+      "chat_score": 75.6,
+      "intelligence": 90.3,
+      "grounding": 90.3,
       "grounding_source": "intelligence_proxy",
       "speed": 53.1,
       "speed_tps": 150.0,
@@ -49,7 +49,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 1
     },
     {
@@ -85,39 +85,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 2
-    },
-    {
-      "id": "deepseek-v3.2",
-      "name": "DeepSeek V3.2",
-      "family": "deepseek-v3.2",
-      "providers": [
-        "SambaNova"
-      ],
-      "free_via": [
-        "gateway"
-      ],
-      "sources": [
-        "gateway",
-        "arena"
-      ],
-      "chat_score": 66.5,
-      "intelligence": 74.3,
-      "grounding": 74.3,
-      "grounding_source": "intelligence_proxy",
-      "speed": 64.1,
-      "speed_tps": 200.0,
-      "latency_ms": null,
-      "context_window": 163840,
-      "arena_score": 1425,
-      "recency_days": null,
-      "reliability_notes": [],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 3
     },
     {
       "id": "gemini-3-pro",
@@ -137,8 +106,8 @@
         "chat_ui"
       ],
       "chat_score": 66.5,
-      "intelligence": 94.1,
-      "grounding": 94.1,
+      "intelligence": 94.2,
+      "grounding": 94.2,
       "grounding_source": "intelligence_proxy",
       "speed": 1.6,
       "speed_tps": 50.0,
@@ -154,7 +123,38 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
+      "rank": 3
+    },
+    {
+      "id": "deepseek-v3.2",
+      "name": "DeepSeek V3.2",
+      "family": "deepseek-v3.2",
+      "providers": [
+        "SambaNova"
+      ],
+      "free_via": [
+        "gateway"
+      ],
+      "sources": [
+        "gateway",
+        "arena"
+      ],
+      "chat_score": 66.2,
+      "intelligence": 73.8,
+      "grounding": 73.8,
+      "grounding_source": "intelligence_proxy",
+      "speed": 64.1,
+      "speed_tps": 200.0,
+      "latency_ms": null,
+      "context_window": 163840,
+      "arena_score": 1425,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
       "rank": 4
     },
     {
@@ -171,9 +171,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 66.4,
-      "intelligence": 72.9,
-      "grounding": 72.9,
+      "chat_score": 66.1,
+      "intelligence": 72.4,
+      "grounding": 72.4,
       "grounding_source": "intelligence_proxy",
       "speed": 64.1,
       "speed_tps": 200.0,
@@ -185,7 +185,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 5
     },
     {
@@ -205,9 +205,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 65.2,
-      "intelligence": 72.3,
-      "grounding": 72.3,
+      "chat_score": 65.0,
+      "intelligence": 71.9,
+      "grounding": 71.9,
       "grounding_source": "intelligence_proxy",
       "speed": 64.1,
       "speed_tps": 200.0,
@@ -221,7 +221,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 6
     },
     {
@@ -241,9 +241,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 65.1,
-      "intelligence": 88.5,
-      "grounding": 88.5,
+      "chat_score": 65.0,
+      "intelligence": 88.3,
+      "grounding": 88.3,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -257,7 +257,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 7
     },
     {
@@ -274,9 +274,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 64.5,
-      "intelligence": 70.4,
-      "grounding": 70.4,
+      "chat_score": 64.2,
+      "intelligence": 69.9,
+      "grounding": 69.9,
       "grounding_source": "intelligence_proxy",
       "speed": 64.1,
       "speed_tps": 200.0,
@@ -291,38 +291,43 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 8
     },
     {
-      "id": "glm-4.7",
-      "name": "GLM 4.7",
-      "family": "glm-4.7",
+      "id": "grok-4",
+      "name": "Grok 4",
+      "family": "grok-4",
       "providers": [
-        "Zhipu AI coding plan"
+        "Kenari",
+        "xAI Grok free"
       ],
       "free_via": [
-        "gateway"
+        "gateway",
+        "chat-ui"
       ],
       "sources": [
         "gateway",
-        "arena"
+        "arena",
+        "chat_ui"
       ],
-      "chat_score": 63.5,
-      "intelligence": 80.4,
-      "grounding": 80.4,
+      "chat_score": 63.3,
+      "intelligence": 91.6,
+      "grounding": 91.6,
       "grounding_source": "intelligence_proxy",
-      "speed": 34.4,
-      "speed_tps": 100.0,
+      "speed": 0.0,
+      "speed_tps": null,
       "latency_ms": null,
-      "context_window": 204800,
-      "arena_score": 1441,
+      "context_window": 1000000,
+      "arena_score": 1475,
       "recency_days": null,
-      "reliability_notes": [],
+      "reliability_notes": [
+        "chat UI: Free tier with limits; X account required"
+      ],
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 9
     },
     {
@@ -353,8 +358,39 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 10
+    },
+    {
+      "id": "glm-4.7",
+      "name": "GLM 4.7",
+      "family": "glm-4.7",
+      "providers": [
+        "Zhipu AI coding plan"
+      ],
+      "free_via": [
+        "gateway"
+      ],
+      "sources": [
+        "gateway",
+        "arena"
+      ],
+      "chat_score": 63.2,
+      "intelligence": 79.9,
+      "grounding": 79.9,
+      "grounding_source": "intelligence_proxy",
+      "speed": 34.4,
+      "speed_tps": 100.0,
+      "latency_ms": null,
+      "context_window": 204800,
+      "arena_score": 1441,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 11
     },
     {
       "id": "claude-opus-4-7",
@@ -371,8 +407,8 @@
         "arena"
       ],
       "chat_score": 62.8,
-      "intelligence": 96.6,
-      "grounding": 96.6,
+      "intelligence": 96.7,
+      "grounding": 96.7,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -384,8 +420,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 11
+      "last_updated": "2027-01-01",
+      "rank": 12
     },
     {
       "id": "qwen3.8-max",
@@ -415,8 +451,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 12
+      "last_updated": "2027-01-01",
+      "rank": 13
     },
     {
       "id": "mimo-v2.5-pro",
@@ -432,9 +468,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 62.4,
-      "intelligence": 89.4,
-      "grounding": 89.4,
+      "chat_score": 62.3,
+      "intelligence": 89.1,
+      "grounding": 89.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -446,8 +482,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 13
+      "last_updated": "2027-01-01",
+      "rank": 14
     },
     {
       "id": "gemini-3.1-pro-preview",
@@ -479,8 +515,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 14
+      "last_updated": "2027-01-01",
+      "rank": 15
     },
     {
       "id": "gemini-2.5-flash",
@@ -499,9 +535,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 61.0,
-      "intelligence": 66.2,
-      "grounding": 66.2,
+      "chat_score": 60.7,
+      "intelligence": 65.7,
+      "grounding": 65.7,
       "grounding_source": "intelligence_proxy",
       "speed": 53.1,
       "speed_tps": 150.0,
@@ -517,8 +553,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 15
+      "last_updated": "2027-01-01",
+      "rank": 16
     },
     {
       "id": "qwen3.7-plus",
@@ -534,9 +570,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 60.4,
-      "intelligence": 87.4,
-      "grounding": 87.4,
+      "chat_score": 60.3,
+      "intelligence": 87.2,
+      "grounding": 87.2,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -548,38 +584,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 16
-    },
-    {
-      "id": "glm-4.6",
-      "name": "GLM 4.6",
-      "family": "glm-4.6",
-      "providers": [
-        "ModelScope"
-      ],
-      "free_via": [
-        "gateway"
-      ],
-      "sources": [
-        "gateway",
-        "arena"
-      ],
-      "chat_score": 59.2,
-      "intelligence": 73.7,
-      "grounding": 73.7,
-      "grounding_source": "intelligence_proxy",
-      "speed": 34.4,
-      "speed_tps": 100.0,
-      "latency_ms": null,
-      "context_window": 204800,
-      "arena_score": 1424,
-      "recency_days": null,
-      "reliability_notes": [],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 17
     },
     {
@@ -596,9 +601,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 59.1,
-      "intelligence": 91.1,
-      "grounding": 91.1,
+      "chat_score": 59.0,
+      "intelligence": 90.8,
+      "grounding": 90.8,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -610,8 +615,39 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 18
+    },
+    {
+      "id": "glm-4.6",
+      "name": "GLM 4.6",
+      "family": "glm-4.6",
+      "providers": [
+        "ModelScope"
+      ],
+      "free_via": [
+        "gateway"
+      ],
+      "sources": [
+        "gateway",
+        "arena"
+      ],
+      "chat_score": 58.9,
+      "intelligence": 73.3,
+      "grounding": 73.3,
+      "grounding_source": "intelligence_proxy",
+      "speed": 34.4,
+      "speed_tps": 100.0,
+      "latency_ms": null,
+      "context_window": 204800,
+      "arena_score": 1424,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 19
     },
     {
       "id": "gemini-2.5-pro",
@@ -627,9 +663,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 58.8,
-      "intelligence": 82.4,
-      "grounding": 82.4,
+      "chat_score": 58.5,
+      "intelligence": 81.9,
+      "grounding": 81.9,
       "grounding_source": "intelligence_proxy",
       "speed": 1.6,
       "speed_tps": 50.0,
@@ -641,8 +677,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 19
+      "last_updated": "2027-01-01",
+      "rank": 20
     },
     {
       "id": "gemma-4-31b",
@@ -661,9 +697,9 @@
         "openrouter",
         "arena"
       ],
-      "chat_score": 58.4,
-      "intelligence": 85.5,
-      "grounding": 85.5,
+      "chat_score": 58.2,
+      "intelligence": 85.2,
+      "grounding": 85.2,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -675,8 +711,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 20
+      "last_updated": "2027-01-01",
+      "rank": 21
     },
     {
       "id": "mimo-v2-pro",
@@ -692,9 +728,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 58.1,
-      "intelligence": 83.8,
-      "grounding": 83.8,
+      "chat_score": 58.0,
+      "intelligence": 83.6,
+      "grounding": 83.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -706,8 +742,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 21
+      "last_updated": "2027-01-01",
+      "rank": 22
     },
     {
       "id": "minimax-m2.5",
@@ -723,9 +759,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 58.0,
-      "intelligence": 60.1,
-      "grounding": 60.1,
+      "chat_score": 57.9,
+      "intelligence": 59.9,
+      "grounding": 59.9,
       "grounding_source": "intelligence_proxy",
       "speed": 64.1,
       "speed_tps": 200.0,
@@ -740,8 +776,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 22
+      "last_updated": "2027-01-01",
+      "rank": 23
     },
     {
       "id": "gpt-oss-120b",
@@ -757,9 +793,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 56.5,
-      "intelligence": 50.8,
-      "grounding": 50.8,
+      "chat_score": 56.4,
+      "intelligence": 50.7,
+      "grounding": 50.7,
       "grounding_source": "intelligence_proxy",
       "speed": 85.9,
       "speed_tps": 483.4,
@@ -771,8 +807,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 23
+      "last_updated": "2027-01-01",
+      "rank": 24
     },
     {
       "id": "qwen3.6-plus",
@@ -788,9 +824,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 56.5,
-      "intelligence": 81.3,
-      "grounding": 81.3,
+      "chat_score": 56.2,
+      "intelligence": 80.8,
+      "grounding": 80.8,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -802,8 +838,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 24
+      "last_updated": "2027-01-01",
+      "rank": 25
     },
     {
       "id": "claude-sonnet-4-5",
@@ -819,9 +855,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 55.9,
-      "intelligence": 86.3,
-      "grounding": 86.3,
+      "chat_score": 55.8,
+      "intelligence": 86.1,
+      "grounding": 86.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -835,38 +871,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 25
-    },
-    {
-      "id": "minimax-m3",
-      "name": "Minimax M3",
-      "family": "minimax-m3",
-      "providers": [
-        "SCNet token plan"
-      ],
-      "free_via": [
-        "gateway"
-      ],
-      "sources": [
-        "gateway",
-        "arena"
-      ],
-      "chat_score": 55.7,
-      "intelligence": 80.2,
-      "grounding": 80.2,
-      "grounding_source": "intelligence_proxy",
-      "speed": 0.0,
-      "speed_tps": null,
-      "latency_ms": null,
-      "context_window": 524288,
-      "arena_score": 1440,
-      "recency_days": null,
-      "reliability_notes": [],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 26
     },
     {
@@ -884,8 +889,8 @@
         "arena"
       ],
       "chat_score": 55.7,
-      "intelligence": 49.2,
-      "grounding": 49.2,
+      "intelligence": 49.0,
+      "grounding": 49.0,
       "grounding_source": "intelligence_proxy",
       "speed": 87.5,
       "speed_tps": 500.0,
@@ -897,8 +902,39 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 27
+    },
+    {
+      "id": "minimax-m3",
+      "name": "Minimax M3",
+      "family": "minimax-m3",
+      "providers": [
+        "SCNet token plan"
+      ],
+      "free_via": [
+        "gateway"
+      ],
+      "sources": [
+        "gateway",
+        "arena"
+      ],
+      "chat_score": 55.4,
+      "intelligence": 79.7,
+      "grounding": 79.7,
+      "grounding_source": "intelligence_proxy",
+      "speed": 0.0,
+      "speed_tps": null,
+      "latency_ms": null,
+      "context_window": 524288,
+      "arena_score": 1440,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 28
     },
     {
       "id": "qwen3.5-397b-a17b",
@@ -914,9 +950,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 55.6,
-      "intelligence": 81.0,
-      "grounding": 81.0,
+      "chat_score": 55.3,
+      "intelligence": 80.5,
+      "grounding": 80.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -928,8 +964,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 28
+      "last_updated": "2027-01-01",
+      "rank": 29
     },
     {
       "id": "gemma-4-26b-a4b",
@@ -948,9 +984,9 @@
         "openrouter",
         "arena"
       ],
-      "chat_score": 54.3,
-      "intelligence": 79.1,
-      "grounding": 79.1,
+      "chat_score": 54.1,
+      "intelligence": 78.6,
+      "grounding": 78.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -962,8 +998,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 29
+      "last_updated": "2027-01-01",
+      "rank": 30
     },
     {
       "id": "qwen3.8-27b",
@@ -979,9 +1015,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 54.3,
-      "intelligence": 79.1,
-      "grounding": 79.1,
+      "chat_score": 54.1,
+      "intelligence": 78.6,
+      "grounding": 78.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -996,8 +1032,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 30
+      "last_updated": "2027-01-01",
+      "rank": 31
     },
     {
       "id": "qwen3-max-preview",
@@ -1013,9 +1049,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 53.6,
-      "intelligence": 77.9,
-      "grounding": 77.9,
+      "chat_score": 53.4,
+      "intelligence": 77.4,
+      "grounding": 77.4,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1027,8 +1063,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 31
+      "last_updated": "2027-01-01",
+      "rank": 32
     },
     {
       "id": "deepseek-v3.1",
@@ -1044,9 +1080,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 53.4,
-      "intelligence": 71.5,
-      "grounding": 71.5,
+      "chat_score": 53.2,
+      "intelligence": 71.0,
+      "grounding": 71.0,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -1058,8 +1094,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 32
+      "last_updated": "2027-01-01",
+      "rank": 33
     },
     {
       "id": "glm-5v-turbo",
@@ -1075,9 +1111,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 52.9,
-      "intelligence": 77.4,
-      "grounding": 77.4,
+      "chat_score": 52.6,
+      "intelligence": 76.9,
+      "grounding": 76.9,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1089,8 +1125,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 33
+      "last_updated": "2027-01-01",
+      "rank": 34
     },
     {
       "id": "mimo-v2-omni",
@@ -1106,9 +1142,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 52.7,
-      "intelligence": 76.8,
-      "grounding": 76.8,
+      "chat_score": 52.4,
+      "intelligence": 76.3,
+      "grounding": 76.3,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1120,8 +1156,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 34
+      "last_updated": "2027-01-01",
+      "rank": 35
     },
     {
       "id": "mistral-medium",
@@ -1137,9 +1173,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 52.0,
-      "intelligence": 75.4,
-      "grounding": 75.4,
+      "chat_score": 51.7,
+      "intelligence": 74.9,
+      "grounding": 74.9,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1153,8 +1189,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 35
+      "last_updated": "2027-01-01",
+      "rank": 36
     },
     {
       "id": "claude-opus-5-6",
@@ -1170,9 +1206,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 51.1,
-      "intelligence": 86.0,
-      "grounding": 86.0,
+      "chat_score": 51.0,
+      "intelligence": 85.8,
+      "grounding": 85.8,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1184,8 +1220,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 36
+      "last_updated": "2027-01-01",
+      "rank": 37
     },
     {
       "id": "deepseek-v4",
@@ -1207,9 +1243,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 51.0,
-      "intelligence": 69.0,
-      "grounding": 69.0,
+      "chat_score": 50.7,
+      "intelligence": 68.5,
+      "grounding": 68.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1223,8 +1259,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 37
+      "last_updated": "2027-01-01",
+      "rank": 38
     },
     {
       "id": "claude-fable-5-2",
@@ -1240,9 +1276,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 50.5,
-      "intelligence": 84.9,
-      "grounding": 84.9,
+      "chat_score": 50.4,
+      "intelligence": 84.7,
+      "grounding": 84.7,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1254,8 +1290,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 38
+      "last_updated": "2027-01-01",
+      "rank": 39
     },
     {
       "id": "gpt-oss-20b",
@@ -1271,9 +1307,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 50.5,
-      "intelligence": 38.8,
-      "grounding": 38.8,
+      "chat_score": 50.4,
+      "intelligence": 38.7,
+      "grounding": 38.7,
       "grounding_source": "intelligence_proxy",
       "speed": 93.8,
       "speed_tps": 744.0,
@@ -1285,43 +1321,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 39
-    },
-    {
-      "id": "grok-3",
-      "name": "Grok 3",
-      "family": "grok-3",
-      "providers": [
-        "GitHub Models",
-        "xAI Grok free"
-      ],
-      "free_via": [
-        "gateway",
-        "chat-ui"
-      ],
-      "sources": [
-        "gateway",
-        "arena",
-        "chat_ui"
-      ],
-      "chat_score": 50.3,
-      "intelligence": 67.6,
-      "grounding": 67.6,
-      "grounding_source": "intelligence_proxy",
-      "speed": 18.8,
-      "speed_tps": 80.0,
-      "latency_ms": null,
-      "context_window": 131072,
-      "arena_score": 1411,
-      "recency_days": null,
-      "reliability_notes": [
-        "chat UI: Free tier with limits"
-      ],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 40
     },
     {
@@ -1347,9 +1347,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 50.2,
-      "intelligence": 67.0,
-      "grounding": 67.0,
+      "chat_score": 50.0,
+      "intelligence": 66.6,
+      "grounding": 66.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1363,7 +1363,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 41
     },
     {
@@ -1380,9 +1380,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 50.2,
-      "intelligence": 84.4,
-      "grounding": 84.4,
+      "chat_score": 50.0,
+      "intelligence": 84.1,
+      "grounding": 84.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1394,8 +1394,44 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 42
+    },
+    {
+      "id": "grok-3",
+      "name": "Grok 3",
+      "family": "grok-3",
+      "providers": [
+        "GitHub Models",
+        "xAI Grok free"
+      ],
+      "free_via": [
+        "gateway",
+        "chat-ui"
+      ],
+      "sources": [
+        "gateway",
+        "arena",
+        "chat_ui"
+      ],
+      "chat_score": 50.0,
+      "intelligence": 67.1,
+      "grounding": 67.1,
+      "grounding_source": "intelligence_proxy",
+      "speed": 18.8,
+      "speed_tps": 80.0,
+      "latency_ms": null,
+      "context_window": 131072,
+      "arena_score": 1411,
+      "recency_days": null,
+      "reliability_notes": [
+        "chat UI: Free tier with limits"
+      ],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 43
     },
     {
       "id": "gemini-4-neon",
@@ -1411,9 +1447,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 49.4,
-      "intelligence": 83.0,
-      "grounding": 83.0,
+      "chat_score": 49.1,
+      "intelligence": 82.5,
+      "grounding": 82.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1425,8 +1461,39 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 43
+      "last_updated": "2027-01-01",
+      "rank": 44
+    },
+    {
+      "id": "grok-5",
+      "name": "Grok 5",
+      "family": "grok-5",
+      "providers": [
+        "Artificial Analysis"
+      ],
+      "free_via": [
+        "gateway",
+        "aa-benchmark"
+      ],
+      "sources": [
+        "artificial_analysis"
+      ],
+      "chat_score": 49.1,
+      "intelligence": 82.7,
+      "grounding": 82.7,
+      "grounding_source": "intelligence_proxy",
+      "speed": 0.0,
+      "speed_tps": null,
+      "latency_ms": null,
+      "context_window": 500000,
+      "arena_score": null,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 45
     },
     {
       "id": "llama-4-maverick-17b-128e",
@@ -1442,9 +1509,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 49.2,
-      "intelligence": 42.7,
-      "grounding": 42.7,
+      "chat_score": 49.1,
+      "intelligence": 42.6,
+      "grounding": 42.6,
       "grounding_source": "intelligence_proxy",
       "speed": 78.1,
       "speed_tps": 400.0,
@@ -1456,8 +1523,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 44
+      "last_updated": "2027-01-01",
+      "rank": 46
     },
     {
       "id": "claude-sonnet-5-6",
@@ -1473,9 +1540,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 48.9,
-      "intelligence": 82.1,
-      "grounding": 82.1,
+      "chat_score": 48.7,
+      "intelligence": 81.6,
+      "grounding": 81.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1487,47 +1554,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 45
-    },
-    {
-      "id": "grok-4",
-      "name": "Grok 4",
-      "family": "grok-4",
-      "providers": [
-        "Kenari",
-        "xAI Grok free",
-        "Artificial Analysis"
-      ],
-      "free_via": [
-        "gateway",
-        "chat-ui",
-        "aa-benchmark"
-      ],
-      "sources": [
-        "gateway",
-        "artificial_analysis",
-        "arena",
-        "chat_ui"
-      ],
-      "chat_score": 48.8,
-      "intelligence": 65.4,
-      "grounding": 65.4,
-      "grounding_source": "intelligence_proxy",
-      "speed": 0.0,
-      "speed_tps": null,
-      "latency_ms": null,
-      "context_window": 1000000,
-      "arena_score": 1475,
-      "recency_days": null,
-      "reliability_notes": [
-        "chat UI: Free tier with limits; X account required"
-      ],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 46
+      "last_updated": "2027-01-01",
+      "rank": 47
     },
     {
       "id": "gemini-4-carbon",
@@ -1543,9 +1571,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 47.7,
-      "intelligence": 79.9,
-      "grounding": 79.9,
+      "chat_score": 47.4,
+      "intelligence": 79.4,
+      "grounding": 79.4,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1557,8 +1585,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 47
+      "last_updated": "2027-01-01",
+      "rank": 48
     },
     {
       "id": "gemini-helium",
@@ -1574,9 +1602,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 47.6,
-      "intelligence": 79.6,
-      "grounding": 79.6,
+      "chat_score": 47.3,
+      "intelligence": 79.1,
+      "grounding": 79.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1588,8 +1616,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 48
+      "last_updated": "2027-01-01",
+      "rank": 49
     },
     {
       "id": "claude-haiku-4-5",
@@ -1605,9 +1633,9 @@
         "arena",
         "chat_ui"
       ],
-      "chat_score": 47.4,
-      "intelligence": 69.3,
-      "grounding": 69.3,
+      "chat_score": 47.2,
+      "intelligence": 68.8,
+      "grounding": 68.8,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1621,8 +1649,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 49
+      "last_updated": "2027-01-01",
+      "rank": 50
     },
     {
       "id": "gpt-6-2-sol",
@@ -1638,9 +1666,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 47.1,
-      "intelligence": 78.8,
-      "grounding": 78.8,
+      "chat_score": 46.8,
+      "intelligence": 78.3,
+      "grounding": 78.3,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1652,8 +1680,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 50
+      "last_updated": "2027-01-01",
+      "rank": 51
     },
     {
       "id": "deepseek-v3",
@@ -1669,9 +1697,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 46.6,
-      "intelligence": 62.6,
-      "grounding": 62.6,
+      "chat_score": 46.5,
+      "intelligence": 62.4,
+      "grounding": 62.4,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -1683,8 +1711,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 51
+      "last_updated": "2027-01-01",
+      "rank": 52
     },
     {
       "id": "glm-4.5",
@@ -1700,9 +1728,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 45.6,
-      "intelligence": 67.6,
-      "grounding": 67.6,
+      "chat_score": 45.3,
+      "intelligence": 67.1,
+      "grounding": 67.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1714,8 +1742,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 52
+      "last_updated": "2027-01-01",
+      "rank": 53
     },
     {
       "id": "qwen3-coder",
@@ -1731,9 +1759,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 45.3,
-      "intelligence": 58.7,
-      "grounding": 58.7,
+      "chat_score": 45.2,
+      "intelligence": 58.5,
+      "grounding": 58.5,
       "grounding_source": "intelligence_proxy",
       "speed": 9.4,
       "speed_tps": 60.0,
@@ -1745,8 +1773,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 53
+      "last_updated": "2027-01-01",
+      "rank": 54
     },
     {
       "id": "gpt-6-1-terra",
@@ -1762,9 +1790,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 45.1,
-      "intelligence": 75.1,
-      "grounding": 75.1,
+      "chat_score": 44.8,
+      "intelligence": 74.7,
+      "grounding": 74.7,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1776,8 +1804,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 54
+      "last_updated": "2027-01-01",
+      "rank": 55
     },
     {
       "id": "muse-wonder-full",
@@ -1793,9 +1821,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 44.5,
-      "intelligence": 74.0,
-      "grounding": 74.0,
+      "chat_score": 44.2,
+      "intelligence": 73.5,
+      "grounding": 73.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1807,8 +1835,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 55
+      "last_updated": "2027-01-01",
+      "rank": 56
     },
     {
       "id": "ling-3-3-flash",
@@ -1824,9 +1852,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 43.5,
-      "intelligence": 70.9,
-      "grounding": 70.9,
+      "chat_score": 43.2,
+      "intelligence": 70.5,
+      "grounding": 70.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1838,8 +1866,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 56
+      "last_updated": "2027-01-01",
+      "rank": 57
     },
     {
       "id": "minimax-m4",
@@ -1855,9 +1883,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 43.4,
-      "intelligence": 72.1,
-      "grounding": 72.1,
+      "chat_score": 43.2,
+      "intelligence": 71.6,
+      "grounding": 71.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1869,8 +1897,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 57
+      "last_updated": "2027-01-01",
+      "rank": 58
     },
     {
       "id": "kimi-k3-1-pro",
@@ -1886,9 +1914,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 43.3,
-      "intelligence": 71.8,
-      "grounding": 71.8,
+      "chat_score": 43.0,
+      "intelligence": 71.3,
+      "grounding": 71.3,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1900,8 +1928,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 58
+      "last_updated": "2027-01-01",
+      "rank": 59
     },
     {
       "id": "muse-wonder",
@@ -1917,9 +1945,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 43.0,
-      "intelligence": 70.1,
-      "grounding": 70.1,
+      "chat_score": 42.8,
+      "intelligence": 69.6,
+      "grounding": 69.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1931,8 +1959,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 59
+      "last_updated": "2027-01-01",
+      "rank": 60
     },
     {
       "id": "claude-sonnet-4",
@@ -1948,9 +1976,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 41.7,
-      "intelligence": 60.1,
-      "grounding": 60.1,
+      "chat_score": 41.6,
+      "intelligence": 59.9,
+      "grounding": 59.9,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -1962,8 +1990,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 60
+      "last_updated": "2027-01-01",
+      "rank": 61
     },
     {
       "id": "gemma-3-27b",
@@ -1979,9 +2007,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 41.7,
-      "intelligence": 53.9,
-      "grounding": 53.9,
+      "chat_score": 41.6,
+      "intelligence": 53.8,
+      "grounding": 53.8,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -1993,38 +2021,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 61
-    },
-    {
-      "id": "muse-ember-1-1",
-      "name": "Muse Ember 1 1",
-      "family": "muse-ember-1-1",
-      "providers": [
-        "Artificial Analysis"
-      ],
-      "free_via": [
-        "gateway",
-        "aa-benchmark"
-      ],
-      "sources": [
-        "artificial_analysis"
-      ],
-      "chat_score": 41.5,
-      "intelligence": 67.3,
-      "grounding": 67.3,
-      "grounding_source": "intelligence_proxy",
-      "speed": 0.0,
-      "speed_tps": null,
-      "latency_ms": null,
-      "context_window": 1048576,
-      "arena_score": null,
-      "recency_days": null,
-      "reliability_notes": [],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 62
     },
     {
@@ -2041,9 +2038,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 41.5,
-      "intelligence": 68.7,
-      "grounding": 68.7,
+      "chat_score": 41.3,
+      "intelligence": 68.2,
+      "grounding": 68.2,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2055,8 +2052,39 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 63
+    },
+    {
+      "id": "muse-ember-1-1",
+      "name": "Muse Ember 1 1",
+      "family": "muse-ember-1-1",
+      "providers": [
+        "Artificial Analysis"
+      ],
+      "free_via": [
+        "gateway",
+        "aa-benchmark"
+      ],
+      "sources": [
+        "artificial_analysis"
+      ],
+      "chat_score": 41.2,
+      "intelligence": 66.9,
+      "grounding": 66.9,
+      "grounding_source": "intelligence_proxy",
+      "speed": 0.0,
+      "speed_tps": null,
+      "latency_ms": null,
+      "context_window": 1048576,
+      "arena_score": null,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 64
     },
     {
       "id": "llama-3.3-70b",
@@ -2073,8 +2101,8 @@
         "arena"
       ],
       "chat_score": 40.5,
-      "intelligence": 39.1,
-      "grounding": 39.1,
+      "intelligence": 39.0,
+      "grounding": 39.0,
       "grounding_source": "intelligence_proxy",
       "speed": 53.1,
       "speed_tps": 150.0,
@@ -2086,8 +2114,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 64
+      "last_updated": "2027-01-01",
+      "rank": 65
     },
     {
       "id": "qwen3-30b-a3b-instruct",
@@ -2103,9 +2131,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 40.2,
-      "intelligence": 56.7,
-      "grounding": 56.7,
+      "chat_score": 40.1,
+      "intelligence": 56.5,
+      "grounding": 56.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2117,8 +2145,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 65
+      "last_updated": "2027-01-01",
+      "rank": 66
     },
     {
       "id": "mistral-5-0-flash",
@@ -2134,9 +2162,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 40.0,
-      "intelligence": 65.9,
-      "grounding": 65.9,
+      "chat_score": 39.8,
+      "intelligence": 65.5,
+      "grounding": 65.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2148,38 +2176,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 66
-    },
-    {
-      "id": "amazon-ergo",
-      "name": "Amazon Ergo",
-      "family": "amazon-ergo",
-      "providers": [
-        "Artificial Analysis"
-      ],
-      "free_via": [
-        "gateway",
-        "aa-benchmark"
-      ],
-      "sources": [
-        "artificial_analysis"
-      ],
-      "chat_score": 39.9,
-      "intelligence": 65.6,
-      "grounding": 65.6,
-      "grounding_source": "intelligence_proxy",
-      "speed": 0.0,
-      "speed_tps": null,
-      "latency_ms": null,
-      "context_window": 1000000,
-      "arena_score": null,
-      "recency_days": null,
-      "reliability_notes": [],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 67
     },
     {
@@ -2196,9 +2193,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 39.8,
-      "intelligence": 58.4,
-      "grounding": 58.4,
+      "chat_score": 39.7,
+      "intelligence": 58.2,
+      "grounding": 58.2,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2210,8 +2207,39 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 68
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "family": "amazon-ergo",
+      "providers": [
+        "Artificial Analysis"
+      ],
+      "free_via": [
+        "gateway",
+        "aa-benchmark"
+      ],
+      "sources": [
+        "artificial_analysis"
+      ],
+      "chat_score": 39.6,
+      "intelligence": 65.2,
+      "grounding": 65.2,
+      "grounding_source": "intelligence_proxy",
+      "speed": 0.0,
+      "speed_tps": null,
+      "latency_ms": null,
+      "context_window": 1000000,
+      "arena_score": null,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 69
     },
     {
       "id": "muse-glimmer-1-5",
@@ -2227,9 +2255,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 39.5,
-      "intelligence": 63.7,
-      "grounding": 63.7,
+      "chat_score": 39.4,
+      "intelligence": 63.5,
+      "grounding": 63.5,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2241,8 +2269,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 69
+      "last_updated": "2027-01-01",
+      "rank": 70
     },
     {
       "id": "claude-haiku-5-5",
@@ -2258,9 +2286,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 39.4,
-      "intelligence": 64.8,
-      "grounding": 64.8,
+      "chat_score": 39.3,
+      "intelligence": 64.6,
+      "grounding": 64.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2272,8 +2300,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 70
+      "last_updated": "2027-01-01",
+      "rank": 71
     },
     {
       "id": "hunyuan-turbos",
@@ -2289,9 +2317,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 39.0,
-      "intelligence": 57.0,
-      "grounding": 57.0,
+      "chat_score": 38.9,
+      "intelligence": 56.8,
+      "grounding": 56.8,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2303,8 +2331,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 71
+      "last_updated": "2027-01-01",
+      "rank": 72
     },
     {
       "id": "inkling-2-small",
@@ -2320,9 +2348,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 38.7,
-      "intelligence": 62.3,
-      "grounding": 62.3,
+      "chat_score": 38.6,
+      "intelligence": 62.1,
+      "grounding": 62.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2334,8 +2362,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 72
+      "last_updated": "2027-01-01",
+      "rank": 73
     },
     {
       "id": "glm-4.6v",
@@ -2351,9 +2379,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 38.4,
-      "intelligence": 56.1,
-      "grounding": 56.1,
+      "chat_score": 38.3,
+      "intelligence": 56.0,
+      "grounding": 56.0,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2365,8 +2393,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 73
+      "last_updated": "2027-01-01",
+      "rank": 74
     },
     {
       "id": "minimax-m2",
@@ -2383,8 +2411,8 @@
         "arena"
       ],
       "chat_score": 38.2,
-      "intelligence": 46.9,
-      "grounding": 46.9,
+      "intelligence": 46.8,
+      "grounding": 46.8,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -2396,8 +2424,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 74
+      "last_updated": "2027-01-01",
+      "rank": 75
     },
     {
       "id": "mistral-small",
@@ -2413,9 +2441,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 37.2,
-      "intelligence": 52.0,
-      "grounding": 52.0,
+      "chat_score": 37.1,
+      "intelligence": 51.8,
+      "grounding": 51.8,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2427,8 +2455,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 75
+      "last_updated": "2027-01-01",
+      "rank": 76
     },
     {
       "id": "gpt-6-luna",
@@ -2444,9 +2472,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 36.7,
-      "intelligence": 59.8,
-      "grounding": 59.8,
+      "chat_score": 36.6,
+      "intelligence": 59.6,
+      "grounding": 59.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2458,8 +2486,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 76
+      "last_updated": "2027-01-01",
+      "rank": 77
     },
     {
       "id": "qwen4-35b-a3b",
@@ -2475,9 +2503,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 36.3,
-      "intelligence": 59.2,
-      "grounding": 59.2,
+      "chat_score": 36.2,
+      "intelligence": 59.1,
+      "grounding": 59.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2489,8 +2517,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 77
+      "last_updated": "2027-01-01",
+      "rank": 78
     },
     {
       "id": "solar-mini-4-5",
@@ -2506,9 +2534,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 35.6,
-      "intelligence": 58.1,
-      "grounding": 58.1,
+      "chat_score": 35.5,
+      "intelligence": 57.9,
+      "grounding": 57.9,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2520,8 +2548,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 78
+      "last_updated": "2027-01-01",
+      "rank": 79
     },
     {
       "id": "reflection-beam",
@@ -2537,9 +2565,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 35.2,
-      "intelligence": 55.9,
-      "grounding": 55.9,
+      "chat_score": 35.1,
+      "intelligence": 55.7,
+      "grounding": 55.7,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2551,8 +2579,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 79
+      "last_updated": "2027-01-01",
+      "rank": 80
     },
     {
       "id": "glm-4.5v",
@@ -2568,9 +2596,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 34.4,
-      "intelligence": 50.8,
-      "grounding": 50.8,
+      "chat_score": 34.3,
+      "intelligence": 50.7,
+      "grounding": 50.7,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2582,8 +2610,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 80
+      "last_updated": "2027-01-01",
+      "rank": 81
     },
     {
       "id": "nemotron-3-5-super-vl",
@@ -2599,9 +2627,9 @@
       "sources": [
         "artificial_analysis"
       ],
-      "chat_score": 33.9,
-      "intelligence": 54.7,
-      "grounding": 54.7,
+      "chat_score": 33.8,
+      "intelligence": 54.6,
+      "grounding": 54.6,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2613,8 +2641,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 81
+      "last_updated": "2027-01-01",
+      "rank": 82
     },
     {
       "id": "gemma-2-27b",
@@ -2630,9 +2658,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 33.5,
-      "intelligence": 32.1,
-      "grounding": 32.1,
+      "chat_score": 33.4,
+      "intelligence": 32.0,
+      "grounding": 32.0,
       "grounding_source": "intelligence_proxy",
       "speed": 48.4,
       "speed_tps": 120.0,
@@ -2644,38 +2672,7 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 82
-    },
-    {
-      "id": "gpt-4o",
-      "name": "GPT 4O",
-      "family": "gpt-4o",
-      "providers": [
-        "G4F"
-      ],
-      "free_via": [
-        "gateway"
-      ],
-      "sources": [
-        "gateway",
-        "arena"
-      ],
-      "chat_score": 33.3,
-      "intelligence": 48.3,
-      "grounding": 48.3,
-      "grounding_source": "intelligence_proxy",
-      "speed": 1.6,
-      "speed_tps": 50.0,
-      "latency_ms": null,
-      "context_window": 128000,
-      "arena_score": 1346,
-      "recency_days": null,
-      "reliability_notes": [],
-      "match_confidence": "high",
-      "below_threshold": false,
-      "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": 83
     },
     {
@@ -2706,8 +2703,39 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
+    },
+    {
+      "id": "gpt-4o",
+      "name": "GPT 4O",
+      "family": "gpt-4o",
+      "providers": [
+        "G4F"
+      ],
+      "free_via": [
+        "gateway"
+      ],
+      "sources": [
+        "gateway",
+        "arena"
+      ],
+      "chat_score": 33.2,
+      "intelligence": 48.2,
+      "grounding": 48.2,
+      "grounding_source": "intelligence_proxy",
+      "speed": 1.6,
+      "speed_tps": 50.0,
+      "latency_ms": null,
+      "context_window": 128000,
+      "arena_score": 1346,
+      "recency_days": null,
+      "reliability_notes": [],
+      "match_confidence": "high",
+      "below_threshold": false,
+      "unverified": false,
+      "last_updated": "2027-01-01",
+      "rank": 85
     },
     {
       "id": "qwen2.5-72b",
@@ -2723,9 +2751,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 31.9,
-      "intelligence": 34.4,
-      "grounding": 34.4,
+      "chat_score": 31.8,
+      "intelligence": 34.3,
+      "grounding": 34.3,
       "grounding_source": "intelligence_proxy",
       "speed": 34.4,
       "speed_tps": 100.0,
@@ -2737,8 +2765,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 85
+      "last_updated": "2027-01-01",
+      "rank": 86
     },
     {
       "id": "phi-4",
@@ -2754,9 +2782,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 31.3,
-      "intelligence": 25.7,
-      "grounding": 25.7,
+      "chat_score": 31.2,
+      "intelligence": 25.6,
+      "grounding": 25.6,
       "grounding_source": "intelligence_proxy",
       "speed": 53.1,
       "speed_tps": 150.0,
@@ -2768,8 +2796,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 86
+      "last_updated": "2027-01-01",
+      "rank": 87
     },
     {
       "id": "llama-3.1-405b",
@@ -2786,8 +2814,8 @@
         "arena"
       ],
       "chat_score": 31.1,
-      "intelligence": 44.4,
-      "grounding": 44.4,
+      "intelligence": 44.3,
+      "grounding": 44.3,
       "grounding_source": "intelligence_proxy",
       "speed": 1.6,
       "speed_tps": 50.0,
@@ -2799,8 +2827,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 87
+      "last_updated": "2027-01-01",
+      "rank": 88
     },
     {
       "id": "mistral-large",
@@ -2820,8 +2848,8 @@
         "chat_ui"
       ],
       "chat_score": 31.0,
-      "intelligence": 37.7,
-      "grounding": 37.7,
+      "intelligence": 37.6,
+      "grounding": 37.6,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -2835,8 +2863,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 88
+      "last_updated": "2027-01-01",
+      "rank": 89
     },
     {
       "id": "claude-3-opus",
@@ -2852,9 +2880,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 28.8,
-      "intelligence": 40.2,
-      "grounding": 40.2,
+      "chat_score": 28.7,
+      "intelligence": 40.1,
+      "grounding": 40.1,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": 40.0,
@@ -2866,8 +2894,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 89
+      "last_updated": "2027-01-01",
+      "rank": 90
     },
     {
       "id": "openai-fast",
@@ -2898,7 +2926,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -2928,7 +2956,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -2960,7 +2988,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -2978,8 +3006,8 @@
         "arena"
       ],
       "chat_score": 23.9,
-      "intelligence": 34.1,
-      "grounding": 34.1,
+      "intelligence": 34.0,
+      "grounding": 34.0,
       "grounding_source": "intelligence_proxy",
       "speed": 0.0,
       "speed_tps": null,
@@ -2994,8 +3022,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 93
+      "last_updated": "2027-01-01",
+      "rank": 94
     },
     {
       "id": "compound-mini",
@@ -3024,7 +3052,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3054,7 +3082,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3084,7 +3112,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3114,7 +3142,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3131,9 +3159,9 @@
         "gateway",
         "arena"
       ],
-      "chat_score": 21.4,
-      "intelligence": 31.6,
-      "grounding": 31.6,
+      "chat_score": 21.3,
+      "intelligence": 31.5,
+      "grounding": 31.5,
       "grounding_source": "intelligence_proxy",
       "speed": 1.6,
       "speed_tps": 50.0,
@@ -3145,8 +3173,8 @@
       "match_confidence": "high",
       "below_threshold": false,
       "unverified": false,
-      "last_updated": "2026-12-31",
-      "rank": 98
+      "last_updated": "2027-01-01",
+      "rank": 99
     },
     {
       "id": "meta-llama-3.3-70b",
@@ -3175,7 +3203,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3205,7 +3233,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3235,7 +3263,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3267,7 +3295,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3285,8 +3313,8 @@
         "arena"
       ],
       "chat_score": 19.6,
-      "intelligence": 21.8,
-      "grounding": 21.8,
+      "intelligence": 21.7,
+      "grounding": 21.7,
       "grounding_source": "intelligence_proxy",
       "speed": 18.8,
       "speed_tps": 80.0,
@@ -3298,7 +3326,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": false,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3328,7 +3356,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3358,7 +3386,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3388,7 +3416,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3418,7 +3446,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3448,7 +3476,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3478,7 +3506,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3508,7 +3536,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3540,7 +3568,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3570,7 +3598,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3600,7 +3628,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3630,7 +3658,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3662,7 +3690,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3692,7 +3720,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3722,7 +3750,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3752,7 +3780,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3782,7 +3810,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3813,7 +3841,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3844,7 +3872,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3874,7 +3902,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3904,7 +3932,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3937,7 +3965,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -3970,7 +3998,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4000,7 +4028,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4031,7 +4059,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4061,7 +4089,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4093,7 +4121,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4125,7 +4153,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4155,7 +4183,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4185,7 +4213,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4215,7 +4243,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4245,7 +4273,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4278,7 +4306,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4309,7 +4337,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4339,7 +4367,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4369,7 +4397,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4399,7 +4427,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4429,7 +4457,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4459,7 +4487,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4489,7 +4517,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4520,7 +4548,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4551,7 +4579,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4581,7 +4609,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4611,7 +4639,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4641,7 +4669,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4671,7 +4699,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4702,7 +4730,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4733,7 +4761,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4763,7 +4791,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4793,7 +4821,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4823,7 +4851,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4853,7 +4881,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4883,7 +4911,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4913,7 +4941,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4944,7 +4972,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -4974,7 +5002,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5004,7 +5032,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5034,7 +5062,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5064,7 +5092,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5099,7 +5127,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5129,7 +5157,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5159,7 +5187,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5189,7 +5217,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5219,7 +5247,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5249,7 +5277,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5279,7 +5307,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5309,7 +5337,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5339,7 +5367,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5369,7 +5397,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5399,7 +5427,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5429,7 +5457,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5459,7 +5487,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5489,7 +5517,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5519,7 +5547,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5555,7 +5583,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5585,7 +5613,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5615,7 +5643,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5645,7 +5673,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5675,7 +5703,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5705,7 +5733,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5735,7 +5763,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5765,7 +5793,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5795,7 +5823,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5825,7 +5853,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5855,7 +5883,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5885,7 +5913,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5915,7 +5943,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5945,7 +5973,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -5975,7 +6003,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6005,7 +6033,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6035,7 +6063,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6065,7 +6093,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6095,7 +6123,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6125,7 +6153,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6155,7 +6183,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6187,7 +6215,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6217,7 +6245,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6247,7 +6275,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6277,7 +6305,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6307,7 +6335,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6337,7 +6365,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6367,7 +6395,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6397,7 +6425,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6427,7 +6455,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6457,7 +6485,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6487,7 +6515,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6517,7 +6545,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6547,7 +6575,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6577,7 +6605,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6607,7 +6635,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6637,7 +6665,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6667,7 +6695,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6697,7 +6725,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6727,7 +6755,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6757,7 +6785,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6787,7 +6815,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6817,7 +6845,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6847,7 +6875,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6877,7 +6905,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6907,7 +6935,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6937,7 +6965,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6967,7 +6995,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -6997,7 +7025,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7027,7 +7055,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7057,7 +7085,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7087,7 +7115,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7117,7 +7145,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7147,7 +7175,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7177,7 +7205,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7207,7 +7235,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7240,7 +7268,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7270,7 +7298,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7300,7 +7328,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7330,7 +7358,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7360,7 +7388,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7393,7 +7421,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7426,7 +7454,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7459,7 +7487,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7492,7 +7520,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7522,7 +7550,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7552,7 +7580,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7582,7 +7610,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7612,7 +7640,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7642,7 +7670,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7672,7 +7700,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7702,7 +7730,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7732,7 +7760,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7762,7 +7790,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7795,7 +7823,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7828,7 +7856,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7861,7 +7889,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7894,7 +7922,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7926,7 +7954,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7959,7 +7987,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -7989,7 +8017,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8022,7 +8050,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8052,7 +8080,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8085,7 +8113,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8118,7 +8146,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8151,7 +8179,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8184,7 +8212,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8217,7 +8245,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8250,7 +8278,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8283,7 +8311,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8316,7 +8344,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8349,7 +8377,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8379,7 +8407,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8412,7 +8440,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8445,7 +8473,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8478,7 +8506,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8510,7 +8538,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8540,7 +8568,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8570,7 +8598,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8600,7 +8628,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8630,7 +8658,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8660,7 +8688,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8690,7 +8718,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8723,7 +8751,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8753,7 +8781,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8783,7 +8811,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8813,7 +8841,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8846,7 +8874,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8876,7 +8904,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8909,7 +8937,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     },
     {
@@ -8942,7 +8970,7 @@
       "match_confidence": "high",
       "below_threshold": true,
       "unverified": true,
-      "last_updated": "2026-12-31",
+      "last_updated": "2027-01-01",
       "rank": null
     }
   ]

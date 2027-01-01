@@ -1,6 +1,6 @@
 {
   "generated_at": null,
-  "count": 553,
+  "count": 554,
   "models": [
     {
       "family": "agnes-1.5-flash",
@@ -2758,7 +2758,6 @@
       "family": "grok-4",
       "sources": [
         "gateway",
-        "artificial_analysis",
         "arena",
         "chat_ui"
       ],
@@ -2770,14 +2769,24 @@
       "virtual_models": [],
       "notes": "",
       "pinned": false,
-      "intelligence": 34.3925547933829,
-      "release_date": "2026-09-21",
-      "price_input_1m": 2,
-      "price_output_1m": 6,
       "arena_score": 1475,
       "ui_name": "xAI Grok free",
       "ui_url": "https://grok.com",
       "ui_limits": "Free tier with limits; X account required"
+    },
+    {
+      "family": "grok-5",
+      "sources": [
+        "artificial_analysis"
+      ],
+      "match_confidence": "high",
+      "model_id": "grok-5",
+      "provider_name": "Artificial Analysis",
+      "context": 500000,
+      "intelligence": 59.6375163284732,
+      "release_date": "2026-12-31",
+      "price_input_1m": 2,
+      "price_output_1m": 6
     },
     {
       "family": "grok-imagine-image",
